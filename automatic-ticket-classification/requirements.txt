@@ -1,0 +1,8 @@
+torch
+scikit-learn
+pandas
+numpy
+datasets
+transformers
+google-generativeai
+tqdm
